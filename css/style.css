@@ -913,24 +913,20 @@ body {
 ================================================== */
 
 .projet-image {
-    width: 105%;
-
-    height: 240px;
-
-    flex-shrink: 0;
-
-    overflow: hidden;
-
-    background-color: #e9e6e1;
+width: 100%;
+height: 210px;
+overflow: hidden;
+background-color: #e9e6e1;
+border-radius: 10px 10px 0 0;
 }
 
 .projet-image img {
-    width: 95%;
-    height: 95%;
-
-    object-fit: cover;
+    display: block;
+    width: 100%;
+    height: 98%;
+    object-position: center;
+    border-radius: 10px 10px 0 0;
 }
-
 
 /* ==================================================
    CONTENU PROJET
